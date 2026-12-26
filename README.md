@@ -1,40 +1,68 @@
-# Hector Torrez
+<a href="https://hectortorrez.com">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Hector Torrez, full-stack software engineer. I build digital products and tools end to end, caring for the details that make them feel good to use.">
+  </picture>
+</a>
 
-Software Engineer building modern web applications with React, TypeScript and Node.js.
+I'm a full-stack developer at [JDK Tech](https://jdk.tech), working remotely from El Salvador on ERP, logistics, and e-commerce software. On my own time I build products with AI, Go, and Swift. Here are three of them.
 
-Currently building production applications at [jdk.tech](https://jdk.tech), including ERP, logistics, e-commerce, and internal business systems.
+<br>
 
-I work across frontend and backend, focusing on scalable architectures, developer experience, and products that solve real business problems. Most of my work today revolves around TypeScript ecosystems, modern React frameworks, APIs, cloud-native services, and AI-powered products.
+<a href="https://app.knowledgehubai.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/knowledgehub-dark.svg">
+    <img src="assets/knowledgehub-light.svg" width="100%" alt="A question answered with a citation that points to the exact line in a PDF">
+  </picture>
+</a>
 
-### What I’m working on
+### [KnowledgeHub AI](https://app.knowledgehubai.dev)
 
-- 🚀 Building production applications at jdk.tech
-- 🎁 Developing real products
-- 🤖 Learning more about AI and AI integrations
-- ⚡ Building full-stack applications with React, Next.js, TanStack Start, and NestJS
-- 🧠 Improving frontend architecture and developer experience
-- ☁️ Exploring Cloudflare Workers and modern cloud-native architectures
+Teams upload their documents, ask questions in plain language, and get answers that cite the original passage. When there isn't enough evidence, it can say so.
 
-### Technologies I enjoy working with
+NestJS · TanStack Start · PostgreSQL · pgvector · [Source](https://github.com/HectorTorrez/knowledgehub-ai)
 
-- **Frontend:** React, Next.js, TanStack Start, TanStack Query, TailwindCSS
-- **Backend:** Node.js, Express, NestJS
-- **Cloud:** Cloudflare Workers, Cloudflare Pages, Wrangler
-- **Database:** PostgreSQL, Supabase
-- **Languages:** TypeScript, JavaScript
-- **Tools:** Docker, Git, Vite
+<br>
 
-### What I've built
+<a href="https://kilora.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/kilora-dark.svg">
+    <img src="assets/kilora-light.svg" width="100%" alt="One car's service history continuing across two workshops and a receipt photo">
+  </picture>
+</a>
 
-- ERP systems
-- Logistics platforms
-- E-commerce applications
-- Financial management tools
-- SaaS products
+### [Kilora](https://kilora.dev)
 
-### Connect with me
+A car's service history that stays with its owner, whichever workshop did the work. Workshops get orders and AI-assisted quotes, and the API keeps each one's prices and private notes hidden from the others.
 
-[Portfolio](https://hectortorrez.com) ·
-[LinkedIn](https://www.linkedin.com/in/hector-torrez/) ·
-[Email](mailto:torrezhectorb@gmail.com) ·
-[Cursor](https://cursor.com/@hectortorrez00)
+Go · React · TanStack Start · PostgreSQL · [Source](https://github.com/HectorTorrez/kilora)
+
+<br>
+
+<a href="https://github.com/HectorTorrez/jotlet">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/jotlet-dark.svg">
+    <img src="assets/jotlet-light.svg" width="100%" alt="A small floating note opening over a code editor with a keyboard shortcut">
+  </picture>
+</a>
+
+### [Jotlet](https://github.com/HectorTorrez/jotlet)
+
+A floating notes window for macOS that opens from anywhere with a shortcut. It also transcribes meetings on-device and summarizes them with the AI CLI you already use.
+
+Swift · SwiftUI · [Source](https://github.com/HectorTorrez/jotlet)
+
+<br>
+
+### What I work with
+
+**Frontend** · TypeScript, React, Next.js, TanStack Start, TanStack Query<br>
+**Backend** · Node.js, NestJS, Express, Go<br>
+**Data** · PostgreSQL, pgvector, Prisma, Supabase, Redis<br>
+**Infrastructure** · AWS, Cloudflare Workers, Docker, Azure Pipelines
+
+### Say hi
+
+[hectortorrez.com](https://hectortorrez.com) · [LinkedIn](https://www.linkedin.com/in/hector-torrez/) · [Email](mailto:torrezhectorb@gmail.com) · [CV](https://hectortorrez.com/hector-torrez-cv.pdf)
